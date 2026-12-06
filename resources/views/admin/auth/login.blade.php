@@ -14,7 +14,7 @@
 <form method="POST" action="{{ route('admin.login.submit') }}" data-validate data-native novalidate>
 @csrf
  <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" required autocomplete="username" value="{{ old('email') }}" placeholder="you@wakatastationers.com"><span class="err">Enter a valid email address.</span></div>
- <div class="field"><label for="password">Password</label><div class="pw" data-pw><input id="password" name="password" type="password" required minlength="6" autocomplete="current-password" placeholder="••••••••" ><button type="button" aria-label="Show password">@icon('eye')</button></div><span class="err">Enter at least 6 characters.</span></div>
+ <div class="field"><label for="password">Password</label><div class="pw" data-pw><input id="password" name="password" type="password" required autocomplete="current-password" placeholder="••••••••" ><button type="button" aria-label="Show password">@icon('eye')</button></div><span class="err">Enter your password.</span></div>
  <div class="row-b"><label class="check"><input type="checkbox" name="remember" checked> Keep me signed in</label><a href="{{ route('admin.forgot-password') }}">Forgot password?</a></div>
  <button class="btn btn-primary btn-block" type="submit">Sign in</button>
 </form>

@@ -12,7 +12,7 @@
   </div>
   <div class="auth-form"><div class="auth-card"><div class="brand-s"><img src="{{ asset('assets/img/logo.png') }}" alt="" width="54" height="52"><b style="font-family:var(--serif);font-size:1.5rem;color:var(--head)">WAKATA Admin</b></div><div style="text-align:center"><span class="avatar lg av-1" style="margin:0 auto 1rem" data-me-initials>{{ $authAdmin->initials ?? '' }}</span><h1 style="font-size:1.7rem">Screen locked</h1><p class="lead"><span data-me-name>{{ $authAdmin->name ?? '' }}</span>, enter your password to continue.</p></div>
 <form method="POST" action="{{ route('admin.unlock') }}" data-validate data-native novalidate>
-@csrf<div class="field"><label for="password">Password</label><div class="pw" data-pw><input id="password" name="password" type="password" required minlength="6" autocomplete="current-password" placeholder="••••••••" ><button type="button" aria-label="Show password">@icon('eye')</button></div><span class="err">Enter at least 6 characters.</span></div><button class="btn btn-primary btn-block" type="submit">Unlock</button></form>
+@csrf<div class="field"><label for="password">Password</label><div class="pw" data-pw><input id="password" name="password" type="password" required autocomplete="current-password" placeholder="••••••••" ><button type="button" aria-label="Show password">@icon('eye')</button></div><span class="err">Enter your password.</span></div><button class="btn btn-primary btn-block" type="submit">Unlock</button></form>
 <div class="foot"><a href="{{ route('admin.login') }}" data-logout>Sign in as someone else</a></div></div></div>
 </div>
 @endsection

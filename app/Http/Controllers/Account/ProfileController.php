@@ -92,7 +92,7 @@ class ProfileController extends Controller
             'new_password_confirmation' => ['required', 'same:new_password'],
         ], [
             'current_password.required'          => 'Enter your current password.',
-            'new_password.min'                   => 'Use at least 8 characters.',
+            'new_password.min'                   => 'Use at least 4 characters.',
             'new_password.different'             => 'Choose a password you have not used here before.',
             'new_password_confirmation.required' => 'Confirm the new password.',
             'new_password_confirmation.same'     => 'The passwords do not match.',
