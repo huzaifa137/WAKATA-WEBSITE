@@ -66,7 +66,7 @@ class SiteContent
         'ox1' => ['about.offer2_text', 'Biology, Chemistry, Physics, Agriculture and more.', 'area', 'about'],
         'ot2' => ['about.offer3_title', 'Past papers and sets', 'line', 'about'],
         'ox2' => ['about.offer3_text', 'Buy one paper, or a whole series at a lower price.', 'area', 'about'],
-        'cph' => ['contact.phone', '+256 700 000 000', 'line', 'contact'],
+        'cph' => ['contact.phone', '+256 782685163', 'line', 'contact'],
         'cem' => ['contact.email', 'info@wakatastationers.com', 'line', 'contact'],
         'coh' => ['contact.hours', 'Monday to Saturday, 8am to 6pm', 'line', 'contact'],
         'csh' => ['contact.address', 'Bat Valley Primary School, Kampala, Uganda', 'line', 'contact'],

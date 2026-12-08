@@ -192,7 +192,7 @@ class AdminEngagementTest extends TestCase
     {
         $this->get(route('site.home'))->assertSee('Quality assessment, priced for every school.')->assertSee('Shop books');
         $this->get(route('site.about'))->assertSee('Written by teachers, for teachers');
-        $this->get(route('site.contact'))->assertSee('+256 700 000 000')->assertSee('info@wakatastationers.com')->assertSee('Monday to Saturday, 8am to 6pm');
+        $this->get(route('site.contact'))->assertSee('+256 782685163')->assertSee('info@wakatastationers.com')->assertSee('Monday to Saturday, 8am to 6pm');
         $this->get(route('site.cart'))->assertSee('Your cart is empty');
         $this->assertSame('WAKATA Stationers | Books, past papers and mock examinations', SiteContent::seo('home', 'title'));
     }
